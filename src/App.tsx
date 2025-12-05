@@ -1,23 +1,19 @@
-import Header from "./Components/Header";
-import NavBar from "./Components/Navbar";
-import About from "./Sections/About";
-import Footer from "./Sections/Footer";
-import Home from "./Sections/Home";
-import Reviews from "./Sections/Reviews";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import TourPage from "./Page/TourPage";
+import HomePage from "./Page/HomePage";
+import AdminPage from "./Page/AdminPage";
 
 
-
-export default function App() {
+function App() {
   return (
-    <>
-      <Header />
-      <NavBar />
-      <Home />
-      <About />
-      <Reviews />
-      <Footer />
-      {/* 9 components one below another */}
-      
-    </>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/admin" element={<AdminPage />} />value
+        <Route path="/tour/:id" element={<TourPage />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
+
+export default App;

@@ -12,7 +12,9 @@ const darkBlue = "#0A3D62";
 export default function Home() {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [isPlaying, setIsPlaying] = useState(false);
-
+const scrollToSection = (id: string) => {
+  document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+};
   const toggleVideo = () => {
     if (!videoRef.current) return;
 
@@ -124,6 +126,7 @@ export default function Home() {
                 backgroundColor: "#093457",
               },
             }}
+            onClick={() => scrollToSection("tours")}
             endIcon={<ArrowForwardIcon />}
           >
             Book Tours

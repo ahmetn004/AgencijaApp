@@ -35,11 +35,11 @@ export default function NavBar() {
 
         {/* NAV ITEMS */}
         <Stack direction="row" spacing={3}>
-          {["home", "tours", "about", "gallery", "reviews", "contact"].map(
+          {["home", "tours", "about", " ", "reviews"].map(
             (item) => (
               <Typography
                 key={item}
-                sx={{
+                sx={{ 
                   cursor: "pointer",
                   textTransform: "capitalize",
                   fontWeight: 500,

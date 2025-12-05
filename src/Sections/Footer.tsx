@@ -13,7 +13,16 @@ export default function Footer() {
   };
 
   return (
-    <Box sx={{ width: "100%", backgroundColor: darkBlue, color: "white", }}>
+    <Box
+      sx={{
+        width: "100%",
+        backgroundColor: darkBlue,
+        color: "white",
+        pt: 8, // padding top to move text lower
+        pb: 4,
+        
+      }}
+    >
       <Box
         sx={{
           display: "flex",
@@ -24,10 +33,10 @@ export default function Footer() {
       >
         {/* Left Column */}
         <Box sx={{ flex: 1 }}>
-          <Typography variant="h5" fontWeight="bold" sx={{ mb: 2 }}>
+          <Typography variant="h5" fontWeight="bold" sx={{ mb: 3 }}>
             Sjenica Lake Tours
           </Typography>
-          <Typography variant="body2" sx={{ mb: 3, color: "white", lineHeight: 1.6 }}>
+          <Typography variant="body2" sx={{ mb: 4, color: "white", lineHeight: 1.6 }}>
             Your gateway to discovering the pristine beauty of Sjenica Lake. We offer authentic,
             sustainable tourism experiences that showcase the natural wonders and rich culture of our
             region.
@@ -56,11 +65,11 @@ export default function Footer() {
 
         {/* Middle Column */}
         <Box sx={{ flex: 1 }}>
-          <Typography variant="h6" fontWeight="bold" sx={{ mb: 2 }}>
+          <Typography variant="h6" fontWeight="bold" sx={{ mb: 3 }}>
             Quick Links
           </Typography>
-          <Stack spacing={1}>
-            {["home", "tours", "about", "gallery", "reviews", "contact"].map((link) => (
+          <Stack spacing={2}>
+            {["home", "tours", "about", "gallery", "reviews"].map((link) => (
               <Typography
                 key={link}
                 sx={{ cursor: "pointer", color: "white", "&:hover": { color: "#a8c6ff" } }}
@@ -74,11 +83,11 @@ export default function Footer() {
 
         {/* Right Column */}
         <Box sx={{ flex: 1 }}>
-          <Typography variant="h5" fontWeight="bold" sx={{ mb: 2 }}>
+          <Typography variant="h5" fontWeight="bold" sx={{ mb: 3 }}>
             Contact Info
           </Typography>
 
-          <Stack direction="row" spacing={1} alignItems="flex-start" sx={{ mb: 1 }}>
+          <Stack direction="row" spacing={1} alignItems="flex-start" sx={{ mb: 2 }}>
             <LocationOnIcon />
             <Typography variant="body2">
               Trg Oslobođenja 15<br />
@@ -86,7 +95,7 @@ export default function Footer() {
             </Typography>
           </Stack>
 
-          <Stack direction="row" spacing={1} alignItems="center" sx={{ mb: 1 }}>
+          <Stack direction="row" spacing={1} alignItems="center" sx={{ mb: 2 }}>
             <PhoneIcon />
             <Typography variant="body2">+381 20 123 456</Typography>
           </Stack>
